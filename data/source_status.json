@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T18:14:02Z",
+  "attempted_at": "2026-12-05T18:17:05Z",
   "sources": {
     "openai": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 241,
       "error": null,
       "consecutive_failures": 0
     },
     "huggingface": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 87,
-      "error": null,
-      "consecutive_failures": 0
-    },
-    "hackaday": {
-      "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
-      "item_count": 214,
-      "error": null,
-      "consecutive_failures": 0
-    },
-    "google-ai": {
-      "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
-      "item_count": 40,
       "error": null,
       "consecutive_failures": 0
     },
     "arduino": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 34,
+      "error": null,
+      "consecutive_failures": 0
+    },
+    "google-ai": {
+      "state": "ok",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
+      "item_count": 40,
       "error": null,
       "consecutive_failures": 0
     },
     "github": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 35,
+      "error": null,
+      "consecutive_failures": 0
+    },
+    "hackaday": {
+      "state": "ok",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
+      "item_count": 221,
       "error": null,
       "consecutive_failures": 0
     },
     "mozilla": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 26,
       "error": null,
       "consecutive_failures": 0
     },
     "raspberrypi": {
       "state": "ok",
-      "attempted_at": "2026-12-04T18:14:02Z",
-      "last_success_at": "2026-12-04T18:14:02Z",
+      "attempted_at": "2026-12-05T18:17:05Z",
+      "last_success_at": "2026-12-05T18:17:05Z",
       "item_count": 24,
       "error": null,
       "consecutive_failures": 0

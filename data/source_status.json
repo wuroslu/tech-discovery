@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-15T06:54:21Z",
+  "attempted_at": "2026-12-16T04:29:12Z",
   "sources": {
     "openai": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
-      "item_count": 239,
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
+      "item_count": 236,
       "error": null,
       "consecutive_failures": 0
     },
     "huggingface": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
-      "item_count": 99,
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
+      "item_count": 104,
       "error": null,
       "consecutive_failures": 0
     },
     "arduino": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
-      "item_count": 39,
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
+      "item_count": 40,
       "error": null,
       "consecutive_failures": 0
     },
     "hackaday": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
       "item_count": 250,
-      "error": null,
-      "consecutive_failures": 0
-    },
-    "github": {
-      "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
-      "item_count": 41,
       "error": null,
       "consecutive_failures": 0
     },
     "google-ai": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
-      "item_count": 40,
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
+      "item_count": 44,
+      "error": null,
+      "consecutive_failures": 0
+    },
+    "github": {
+      "state": "ok",
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
+      "item_count": 42,
       "error": null,
       "consecutive_failures": 0
     },
     "mozilla": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
       "item_count": 26,
       "error": null,
       "consecutive_failures": 0
     },
     "raspberrypi": {
       "state": "ok",
-      "attempted_at": "2026-12-15T06:54:21Z",
-      "last_success_at": "2026-12-15T06:54:21Z",
+      "attempted_at": "2026-12-16T04:29:12Z",
+      "last_success_at": "2026-12-16T04:29:12Z",
       "item_count": 28,
       "error": null,
       "consecutive_failures": 0

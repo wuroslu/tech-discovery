@@ -780,6 +780,68 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "status": "published",
+      "published_at": "2026-12-27T09:34:51Z",
+      "editor_note": "本期精选12月22日至25日的三条近期进展，原文均于12月27日核对，不将补看消息写成今日首发。",
+      "items": [
+        {
+          "title_zh": "Kimi 推出首个 Flash 模型，适合高频编程和多模态任务",
+          "what_zh": "Kimi 于12月25日发布中文正式介绍，K3.2 Flash 此前已于12月21日进入 Kimi Code，支持最高100万 token 上下文、图片和视频输入及三档思考强度。新版陆续覆盖网页、手机应用、Work 和 Code；常规 API 与模型权重将在之后开放。",
+          "why_zh": "处理大量代码、文档或重复测试时，可以用 Flash 承担常规工作，将复杂规划留给更强的模型。先用自己的任务比较实际耗时和总 token 消耗。",
+          "caveat_zh": "Kimi Code 中新 Plus／旧 Andante 及以上会员可用，普通按量 API 尚未上线。官方公布的计划价格为每百万 token 输入2元、输出8元、缓存命中0.04元。模型可能过度思考或超出文件访问范围，效果未独立实测，应限定权限。",
+          "category": "ai",
+          "url": "https://www.kimi.com/news/kimi-k3-2-flash",
+          "original_title": "Kimi K3.2 Flash：我们第一个 Flash 模型",
+          "source_name": "Kimi",
+          "source_language": "zh",
+          "source_published_at": "2026-12-25",
+          "verification_source_urls": [
+            "https://www.kimi.com/code/docs/kimi-code/whats-new"
+          ],
+          "id": "curated-917e6d8fd4ab438a6cd7",
+          "checked_at": "2026-12-27T09:34:51Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Claude 项目可互相发送消息，支持跨项目协作",
+          "what_zh": "Anthropic 于12月22日开放项目间通信测试版。一个 Claude 项目可以询问另一个项目、传达决定或交接工作。首次跨项目发消息时需要用户授权；用户也能在项目设置中关闭通信。",
+          "why_zh": "同时维护多个长期项目时，可以在不手动复制每次对话的情况下传递阶段成果。例如开发项目可以向文档项目询问最新规范。敏感项目仍应保持隔离。",
+          "caveat_zh": "目前仅面向 Claude 应用中的个人 Pro、Max 和 Ultra 付费套餐，仍是测试功能，具体体验可能变化。跨项目发送可能分享上下文，建议逐次授权并核查内容；中国大陆账号可用性未确认。",
+          "category": "software",
+          "url": "https://claude.com/changelog/projects-can-message-each-other",
+          "original_title": "Projects can now message each other",
+          "source_name": "Anthropic",
+          "source_language": "en",
+          "source_published_at": "2026-12-22",
+          "verification_source_urls": [
+            "https://code.claude.com/docs/en/claude-projects"
+          ],
+          "id": "curated-5dbf80efab1a07384d10",
+          "checked_at": "2026-12-27T09:34:51Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "PowerToys 0.103 正式版：工作区可用命令行启动",
+          "what_zh": "微软于12月22日发布 Windows 工具集 PowerToys v0.103.3551。工作区编辑器更新为 WinUI 3，新增命令行以查询及启动已保存的工作区；高级粘贴新增可调质量的 JPG 文件输出，命令面板加入新版性能监控和托盘快捷入口。",
+          "why_zh": "常在多个应用间切换的用户，可以把开发或办公工作区配置好，再通过脚本一键恢复窗口布局；粘贴压缩图片和快速查看系统资源也能减少来回切换。",
+          "caveat_zh": "PowerToys 本身免费开源。官方提示商店版更新可能暂未显示；使用 Mouse Without Borders 的多台电脑须同步升级到相同版本，否则新版无法连接旧版。性能改善来自发布说明，本站未实测。",
+          "category": "software",
+          "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
+          "original_title": "Release v0.103.3551",
+          "source_name": "Microsoft PowerToys",
+          "source_language": "en",
+          "source_published_at": "2026-12-22",
+          "verification_source_urls": [
+            "https://learn.microsoft.com/en-us/windows/powertoys/"
+          ],
+          "id": "curated-28e346001886572fe366",
+          "checked_at": "2026-12-27T09:34:51Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }

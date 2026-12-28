@@ -842,6 +842,69 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "status": "published",
+      "published_at": "2026-12-28T09:36:18Z",
+      "editor_note": "本期精选12月21日至26日发布的三条进展，均于12月28日核对。移动端消息为近期补看，新版候选不等同于正式版。",
+      "items": [
+        {
+          "title_zh": "Google Antigravity 已推出手机端，可远程跟进编码任务",
+          "what_zh": "Google 于12月21日发布 Antigravity 原生 Android 和 iOS 应用。手机既能发起云端编码任务，也能配对在线电脑上的 Antigravity 桌面端或 CLI，查看任务进度、代码变更、预览和测试结果，并处理审批。",
+          "why_zh": "离开电脑后也能知道 Agent 是否完成、是否需要人工输入，不必一直远程看桌面；本地任务与云端任务可分开管理。",
+          "caveat_zh": "Android 14+、iOS/iPadOS 26+。支持免费个人账户的远程代理和远程控制，但额度、模型和付费权益不同；本地连接需要主机在线。官方地区列表不含中国大陆，且移动端暂不覆盖欧洲经济区、英国、瑞士。并非控制任意第三方应用的通用远程桌面。",
+          "category": "software",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "original_title": "Introducing Google Antigravity on Android and iOS",
+          "source_name": "Google Antigravity",
+          "source_language": "en",
+          "source_published_at": "2026-12-21",
+          "verification_source_urls": [
+            "https://antigravity.google/docs/mobile/overview/",
+            "https://antigravity.google/docs/faq/"
+          ],
+          "id": "curated-3fc99634c5c67d06b052",
+          "checked_at": "2026-12-28T09:36:18Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "开源笔记 Trilium 0.109 新增提醒、任务列表和三星笔记导入",
+          "what_zh": "Trilium 于12月25日发布 v0.109.0。笔记可设置重复提醒，新任务列表可按日期或优先级整理（测试版），还加入三星 Notes 的 .sdocx 文件导入、墨水屏模式和桌面笔记深链接。",
+          "why_zh": "想把资料、学习计划与待办统一放在自己控制的知识库中，可以试试这个免费开源工具；离线提醒适合日常管理。",
+          "caveat_zh": "任务列表仍处测试阶段；自托管服务器、推送及可选 AI 服务可能有各自成本。升级前尤需检查 Docker 数据路径：官方警告 v0.106–v0.108 的旧路径挂载可能使笔记留在容器内部，直接拉取新镜像有数据丢失风险，须先备份并按发布说明迁移。",
+          "category": "software",
+          "url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0",
+          "original_title": "v0.109.0",
+          "source_name": "TriliumNext",
+          "source_language": "en",
+          "source_published_at": "2026-12-25",
+          "verification_source_urls": [
+            "https://github.com/TriliumNext/Trilium"
+          ],
+          "id": "curated-0fd96e0ab35732a1ffd6",
+          "checked_at": "2026-12-28T09:36:18Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "vLLM-Omni 候选版支持无需手动划分轮次的实时语音",
+          "what_zh": "开源多模态推理框架 vLLM-Omni 于12月26日发布 v0.36.0rc1，新增兼容 OpenAI Live 会话的接口，支持 MiniCPM-o 4.5 和 PersonaPlex 自动判断何时听、何时说；同时加入 Hy-SimulMT 中英实时同传支持，并与 vLLM 0.36.0 对齐。",
+          "why_zh": "开发语音助手或机器人时，可以关注这种端到端会话方式，减少手工判断停顿和轮次的逻辑。可先用小规模对话测延迟、打断行为和资源需求。",
+          "caveat_zh": "这是候选版本，不是稳定版本，兼容接口也不等同于 OpenAI 服务。框架采用 Apache-2.0，模型权重许可、硬件兼容性、推理质量和实际成本需要分别核对；本地部署仍要自备足够的算力，本站未实测。",
+          "category": "ai",
+          "url": "https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0rc1",
+          "original_title": "v0.36.0rc1",
+          "source_name": "vLLM-Omni",
+          "source_language": "en",
+          "source_published_at": "2026-12-26",
+          "verification_source_urls": [
+            "https://github.com/vllm-project/vllm-omni"
+          ],
+          "id": "curated-e071703a95a3e9f9e9c2",
+          "checked_at": "2026-12-28T09:36:18Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }

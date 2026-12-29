@@ -905,6 +905,68 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "status": "published",
+      "published_at": "2026-12-29T09:32:08Z",
+      "editor_note": "本期三条：云端应用预览、轻量文档识别与机器人基础模型。均核对了一手资料及使用边界。",
+      "items": [
+        {
+          "title_zh": "Codex Cloud 可以直接预览 iPhone 和 iPad 应用",
+          "what_zh": "OpenAI 在 12 月 28 日宣布，具备 Codex Cloud 权限的 Plus、Pro 和 Business 用户，可在电脑或手机上描述想开发的 iOS 应用，在聊天旁操作实时预览并迭代。也可用同账号打开私有预览链接体验。",
+          "why_zh": "独立开发者可先在云端验证页面与交互，不必为了试一个界面先安装 Xcode 或保持 Mac 在线。",
+          "caveat_zh": "预览仅支持部分 SwiftUI 能力，不支持 Android 或 Apple Watch；不是原生 App 安装。正式编译、签名、安装仍需要 Mac 与 Xcode。受套餐额度、地区及工作区权限限制。",
+          "category": "software",
+          "source_name": "OpenAI Developer Community",
+          "original_title": "Build and preview iPhone apps from your iPhone",
+          "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+          "source_language": "en",
+          "source_published_at": "2026-12-28",
+          "id": "curated-16714e0974608cca3e7b",
+          "checked_at": "2026-12-29T09:32:08Z",
+          "review_status": "reviewed",
+          "verification_source_urls": [
+            "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+          ]
+        },
+        {
+          "title_zh": "蚂蚁数科开放 0.8B 文档识别模型 DT-OCR",
+          "what_zh": "DT-OCR-1.0 于 12 月 21 日发布，12 月 28 日公开权重及代码，采用 Apache 2.0 许可。识别模型基于 Qwen3.5，能读取文字、表格和公式；配合 PP-DocLayoutV4 版面分析模型，可把多页 PDF 和扫描图像转换为 Markdown 与结构化 JSON。",
+          "why_zh": "适合将论文、说明书、物料表等扫描文件变为可搜索的资料。识别模型体量较小，可先尝试本地处理，不必把私人文档传给在线 OCR 服务。",
+          "caveat_zh": "单个裁剪区域可使用 Transformers 直接识别，整页解析还需要独立版面模型。官方整页部署示例使用 Linux 和 NVIDIA GPU；不支持跨页表格拼接，关键数字、公式需人工确认。速度数据是厂商在 A800 上的测试结果，并非普通电脑实测。",
+          "category": "ai",
+          "source_name": "蚂蚁数字科技",
+          "original_title": "DT-OCR-1.0",
+          "url": "https://github.com/ant-research/DT-OCR/blob/main/README_zh-CN.md",
+          "source_language": "zh",
+          "source_published_at": "2026-12-28",
+          "id": "curated-0ea831b9d61b9b9eb3ab",
+          "checked_at": "2026-12-29T09:32:08Z",
+          "review_status": "reviewed",
+          "verification_source_urls": [
+            "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+          ]
+        },
+        {
+          "title_zh": "原力灵机发布 DM1-Flash 机器人基础模型",
+          "what_zh": "Dexmal 于 12 月 28 日公开约 50 亿参数的 DM1-Flash 权重与推理项目，把任务理解、推理及灵巧操作放在同一模型内。它提供显式推理与低延迟两种模式，开源项目采用 Apache 2.0 许可，vLLM-Omni 已支持该模型。",
+          "why_zh": "它代表机器人 AI 从单纯问答向理解环境、完成实际操作迈进，可作为研究视觉语言动作模型的参考。",
+          "caveat_zh": "官方推理示例在 Linux、RTX 4090 上验证；单卡支持并不意味着普通电脑、树莓派能运行。厂商公布的实验结果不能直接推广到任意机械臂或机器人，仍需针对具体设备和安全性验证。",
+          "category": "ai",
+          "source_name": "原力灵机 Dexmal",
+          "original_title": "DM1-Flash：迈向灵巧智能",
+          "url": "https://github.com/dexmal/opendm/blob/main/README.zh-CN.md",
+          "source_language": "zh",
+          "source_published_at": "2026-12-28",
+          "id": "curated-2049e0524265fd9d7a23",
+          "checked_at": "2026-12-29T09:32:08Z",
+          "review_status": "reviewed",
+          "verification_source_urls": [
+            "https://github.com/dexmal/opendm"
+          ]
+        }
+      ]
     }
   ]
 }

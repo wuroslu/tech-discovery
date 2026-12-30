@@ -967,6 +967,89 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "status": "published",
+      "published_at": "2026-12-30T09:32:42Z",
+      "editor_note": "本期聚焦12月28日至29日的四条实质进展：实时语音协作、编码工作流与模型 API。区分权重开放、服务上线及厂商测试。",
+      "items": [
+        {
+          "title_zh": "MiniCPM-o 5.5 开放权重，边看边聊时也能调用工具",
+          "what_zh": "OpenBMB 于12月29日公开 MiniCPM-o 5.5 权重、代码和部署指南；API 已于23日发布。35B-A3B 混合专家模型可同时处理持续音视频、语音回复和工具调用，还能把长任务交给 Codex、Claude Code 等后台代理，保持前台对话。",
+          "why_zh": "实时语音助手不必等任务执行完才继续交流。做辅助办公、视觉问答或机器人交互实验时，可以从这种前后台解耦设计借鉴思路。",
+          "caveat_zh": "权重与代码采用 Apache-2.0。官方报告优化后的 M4 iPad 原型内存占用约7.58 GiB，不代表所有平板或普通电脑都能流畅运行。提供 GGUF、AWQ 等量化权重，推理框架须核对5.5版本兼容性；在线 API 费用与额度另查，本站未实测。",
+          "category": "ai",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "original_title": "MiniCPM-o: See, listen, and speak while thinking and acting",
+          "source_name": "OpenBMB",
+          "source_language": "en",
+          "source_published_at": "2026-12-29",
+          "verification_source_urls": [
+            "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+            "https://github.com/sgl-project/sglang-omni/issues/6972"
+          ],
+          "id": "curated-79bde01e72b89b2248b7",
+          "checked_at": "2026-12-30T09:32:42Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "OpenCode 2.7 改善子代理协作，脚本可调用内部 API",
+          "what_zh": "开源编程助手 OpenCode 于12月29日发布 v2.7.0。Code Mode 内的脚本可调用受权限控制的 OpenCode API；子代理会等待后台任务完成再报告，上下文压缩后保留运行中的任务与子代理状态。网页抓取也转入 Code Mode。",
+          "why_zh": "同时运行多个编程任务时，能减少子代理提前报告完成的问题；对希望自己编排 Agent 工作流的人，内部 API 提供了更多可控能力。",
+          "caveat_zh": "客户端开源，不意味着模型服务免费；费用、配额和地区限制取决于所选模型服务。升级会改变权限行为：旧 webfetch 工具已移除，内置 explore 默认允许 execute；使用严格权限或自定义代理的项目，先检查规则、在非重要项目测试。",
+          "category": "software",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+          "original_title": "Release v2.7.0",
+          "source_name": "OpenCode",
+          "source_language": "en",
+          "source_published_at": "2026-12-29",
+          "verification_source_urls": [
+            "https://opencode.ai/docs/permissions/",
+            "https://opencode.ai/docs/providers/"
+          ],
+          "id": "curated-1d61e4bb68272499e426",
+          "checked_at": "2026-12-30T09:32:42Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "蚂蚁开放 LLaDA3.0-Live，语音可打断并修改后台任务",
+          "what_zh": "蚂蚁 inclusionAI 于12月28日上传 LLaDA3.0-Live 模型，29日继续更新。它支持中英双向实时语音，能区分简短附和和打断，也可把任务交给外部代理，在执行期间接收语音修改。语言主干为7.9B混合专家模型，每 token 激活1.3B。",
+          "why_zh": "与普通先录音再问答的助手相比，它更贴近自然交谈。适合研究语音助理如何在用户改变主意时继续更新任务，而不必重新开始对话。",
+          "caveat_zh": "代码及 Thinker 权重为 Apache-2.0，官方有单卡 Linux＋支持 BF16 的 NVIDIA GPU 对话示例；高并发方案需要两张 GPU。默认网页示例只展示委派请求，不会执行，搜索和工具服务须另接，可能收费；错听、误打断仍存在。加载自定义模型代码前宜审查。",
+          "category": "ai",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+          "original_title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "source_name": "inclusionAI / 蚂蚁集团",
+          "source_language": "en",
+          "source_published_at": "2026-12-28",
+          "verification_source_urls": [
+            "https://huggingface.co/inclusionAI/LLaDA3.0-Live/commits/main",
+            "https://github.com/inclusionAI/LLaDA3.0-Live"
+          ],
+          "id": "curated-0bd36cbb34b52f09cf66",
+          "checked_at": "2026-12-30T09:32:42Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Kimi K3.2 Flash 后续：普通按量 API 已开放",
+          "what_zh": "Kimi 12月29日更新的官方价格指南确认，开发者现可在开放平台直接调用 kimi-k3.2-flash，而不再只通过客户端或订阅使用。模型支持100万 token 上下文和图像、视频输入，人民币费率为每百万输入2元、输出8元、缓存命中0.04元。",
+          "why_zh": "这是12月27日精选中提到的模型开放计划的实质进展。现在可在自己的应用或脚本里测试高频、长文档处理或并行子代理任务。",
+          "caveat_zh": "API 需充值并使用独立 Key，与 Kimi 个人会员额度分开；5分钟和1小时缓存写入分别为每百万 token 2元和4元，报价不含适用税费。尚未确认开放权重已经发布；使用地区、账户及数据合规要求以平台为准。",
+          "category": "ai",
+          "url": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+          "original_title": "Kimi K3.2 Flash 价格指南：会员方案与 API 费用",
+          "source_name": "Kimi",
+          "source_language": "zh",
+          "source_published_at": "2026-12-29",
+          "verification_source_urls": [
+            "https://www.kimi.com/news/kimi-k3-2-flash"
+          ],
+          "id": "curated-e5a06558470db329c44a",
+          "checked_at": "2026-12-30T09:32:42Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }

@@ -1050,6 +1050,109 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "published",
+      "published_at": "2026-12-31T09:34:15Z",
+      "editor_note": "本期关注近几日的开源创作工具、安卓辅助控制台、编码协作与图像、语音 API。区分可免费安装的软件、付费模型服务和实验功能。",
+      "items": [
+        {
+          "title_zh": "Shotcut 27.1 Alpha：开源视频剪辑器开始支持 MCP",
+          "what_zh": "Shotcut 于12月27日发布 27.1 的 Alpha 预览。Windows、macOS、Linux 新增 Vulkan GPU 处理模式，涵盖解码、滤镜、预览和编码；Coproducer 面板支持 QML 脚本操作时间线、字幕等，也提供本机 MCP 服务，外部 AI 可在能够撤销的事务中编辑项目。",
+          "why_zh": "制作教程、短视频或产品演示时，可以让脚本批量处理字幕、转场和滤镜，也能探索 AI 与人工共享同一条剪辑时间线的工作流。",
+          "caveat_zh": "Shotcut 本身免费开源；AI 功能为可选项，需另配兼容 API 或本地 llama.cpp 模型，模型和硬件成本另计。正式版预计2027年1月底发布；当前 Alpha 可能有崩溃和 GPU 兼容问题，先用副本测试，勿覆盖正在制作的项目。",
+          "category": "software",
+          "url": "https://forum.shotcut.org/t/try-out-alpha-version-26-12-26-a-preview-of-27-1/52454",
+          "original_title": "Try out ALPHA version 26.12.26 --- a preview of 27.1",
+          "source_name": "Shotcut 官方论坛",
+          "source_language": "en",
+          "source_published_at": "2026-12-27",
+          "verification_source_urls": [
+            "https://shotcut.org/"
+          ],
+          "id": "curated-3df5f95daf783e805df5",
+          "checked_at": "2026-12-31T09:34:15Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "PhoneBox 更新：旧安卓手机可以做电脑状态与 AI 编程控制台",
+          "what_zh": "开源 PhoneBox 于12月30日发布 0.13.10，简化 Wi-Fi 配对和多 Windows 账户切换，并新增 Todoist 任务面板、竖向页面排列。它由手机端和电脑端程序组成，本来就能显示 CPU、GPU、内存、Codex 等编码工具的额度和会话，还支持自定义触控按钮。",
+          "why_zh": "闲置安卓手机可以当小型桌面仪表盘，边写代码边看任务及电脑负载，无需再购买专用副屏。",
+          "caveat_zh": "MIT 许可、免费、不要求 Root 或 PhoneBox 账号；Android 5+ 可用，建议6+，电脑支持 Windows、macOS、Linux。需安装桌面端及 APK，USB 模式需调试授权，Wi-Fi 配对默认关闭。官方提示有仿冒安装包，且 Windows 发布程序尚未代码签名；只用官方 Releases，核对校验值，不关闭系统保护。额度数据依平台支持，不是官方计费保证。",
+          "category": "software",
+          "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.13.10",
+          "original_title": "PhoneBox 0.13.10",
+          "source_name": "PhoneBox GitHub",
+          "source_language": "en",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://github.com/ersinkoc/phonebox",
+            "https://github.com/ersinkoc/phonebox/blob/v0.13.10/SECURITY.md"
+          ],
+          "id": "curated-3d340bd623e198294cff",
+          "checked_at": "2026-12-31T09:34:15Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "千问 Qwen-Image-3.5 上线，可直接输出透明 PNG",
+          "what_zh": "阿里云百炼于12月30日上架 Qwen-Image-3.5，统一文生图和图像编辑，单次最多输入10张参考图，可指定人物、商品、风格或局部修改区域。支持 RGBA 透明通道，能直接生成带透明背景的图标、贴纸和游戏精灵图。官方还宣称连续编辑时能更好保留未修改区域。",
+          "why_zh": "制作应用图标、角色素材和二维游戏资产时，不必每次都重新抠图；多张参考图也方便尝试维持角色和产品外观一致。",
+          "caveat_zh": "是百炼云端服务，尚未核实公开权重。以北京地域1K输出为例，输入每张约0.0071美元、输出每张约0.0113美元，分别计费；2K输出约0.0226美元/张。新加坡符合条件的免费额度为输入与输出合计10张，限90天。多轮一致性是厂商说法，仍需人工检查；调用前确认账户与地域价格。",
+          "category": "ai",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+          "original_title": "qwen-image-3.5",
+          "source_name": "阿里云百炼",
+          "source_language": "en",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://www.alibabacloud.com/help/zh/model-studio/qwen-image-edit-guide",
+            "https://www.alibabacloud.com/help/zh/model-studio/model-pricing",
+            "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models"
+          ],
+          "id": "curated-bed8ab03b5596f49387e",
+          "checked_at": "2026-12-31T09:34:15Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Qwen Code 0.35：尝试让多个编码会话协同执行",
+          "what_zh": "Qwen Code 于12月30日发布 v0.35.0。新增由后台服务协调多个会话的 Swarm 模式及 Web Shell 实时面板；Managed Agent 可把排队中的消息立刻发给正在生成的模型。还能查看并释放闲置运行环境，以及受控安装、回滚自动生成的 SKILL.md。",
+          "why_zh": "当多个编码代理同时处理不同模块时，统一观察会话、及时纠正方向和回收闲置资源，比为每个代理单独开终端方便。",
+          "caveat_zh": "Swarm 仍是默认关闭的实验功能，先在非重要仓库试用；并行任务可能增加模型用量，需隔离工作目录并检查修改冲突。客户端采用 Apache-2.0，推理费用、账户额度和地区取决于所选服务；不代表免费使用全部模型。",
+          "category": "software",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+          "original_title": "Release v0.35.0",
+          "source_name": "Qwen Code GitHub",
+          "source_language": "en",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://github.com/QwenLM/qwen-code/blob/main/docs/users/configuration/auth.md",
+            "https://github.com/QwenLM/qwen-code/blob/main/LICENSE"
+          ],
+          "id": "curated-7254016557c126e8026e",
+          "checked_at": "2026-12-31T09:34:15Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "千问语音 4 系列开放 API，实时对话按会话秒数计费",
+          "what_zh": "百炼12月30日上架 Qwen-Audio-4 的 Live、TTS、ASR 和流式 ASR 四个接口。Live 能边说边听，把任务交给应用或后台模型，并在执行期间接受修改和取消；两种 ASR 可区分说话人，TTS 支持方言和语气控制。Live 提供 WebSocket 和 WebRTC 接入示例。",
+          "why_zh": "要做语音办公助手、实时字幕或智能设备交互，可以分别选用对话、合成、识别接口，不必自行部署整套模型。",
+          "caveat_zh": "北京和新加坡可用，Live 北京活跃和待机每秒分别0.000424、0.000212美元（约1.53、0.76美元/小时）；静音不会自动进入低价待机，后台模型另计费。新加坡符合条件的 Live 免费额度为36000秒、有效期90天。云端服务需 API Key，未确认开放权重；录音涉及隐私，接入前核对费用与授权。",
+          "category": "ai",
+          "url": "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models",
+          "original_title": "大模型服务平台百炼：模型上架与更新（2026-12-30）",
+          "source_name": "阿里云百炼",
+          "source_language": "zh",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://www.alibabacloud.com/help/zh/model-studio/qwen-audio-live",
+            "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+          ],
+          "id": "curated-b2b6c9034da774a9ac47",
+          "checked_at": "2026-12-31T09:34:15Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }

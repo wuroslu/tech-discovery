@@ -1153,6 +1153,93 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "status": "published",
+      "published_at": "2027-01-01T09:36:22Z",
+      "editor_note": "新年首期聚焦几项可尝试的低成本开发和创作工具，以及尚待开放的小米机器人研究。",
+      "items": [
+        {
+          "title_zh": "TinyASR 改用 Apache 2.0，本地语音识别模型体积约 30–38 MiB",
+          "what_zh": "Telegram 的 TinyASR 于12月17日首次公开，12月29日更新模型许可，12月30日开发者确认改为 Apache 2.0。每个 INT4 语言模型包压缩后约30–38 MiB，覆盖75种语言和书写变体（含中文）。Rust 推理库支持 ARM、x86 和浏览器 WebAssembly，可流式转写，也可对完整录音做二次识别，输出标点和时间戳。",
+          "why_zh": "为安卓聊天、语音记事或电脑输入工具接入离线识别时，小模型有机会避免昂贵的云端转写和上传音频；可先在官方网页演示中试读中文。",
+          "caveat_zh": "现行代码和模型标为 Apache 2.0，可在遵守许可条件下本地使用；集成前确认固定版本和第三方依赖的许可证，不把历史 GPL 版本视作自动换证。约100 MiB 内存及速度为项目测试值；混合语言、噪声和设备实际效果需自行测量，不保证替代全部云端识别。",
+          "category": "ai",
+          "url": "https://github.com/dkaraush/tinyasr/issues/80",
+          "original_title": "Clarify licensing consistency across GitHub and Hugging Face (Apache-2.0 vs. leftover GPL-3.0 references)",
+          "source_name": "TinyASR 作者的 GitHub 许可确认",
+          "source_language": "en",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://huggingface.co/TelegramMessenger/TinyASR",
+            "https://huggingface.co/TelegramMessenger/TinyASR/commits/main",
+            "https://github.com/dkaraush/tinyasr",
+            "https://dkaraush.github.io/tinyasr/web/"
+          ],
+          "id": "curated-5267ee3885dce3657446",
+          "checked_at": "2027-01-01T09:36:22Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Tinydroid 0.11.5：不用完整虚拟机运行 Android 11 应用",
+          "what_zh": "Tinydroid 于12月29日发布0.11.5。项目在一个进程里实现 Android 11 应用运行环境，而不是启动整部虚拟手机。此次改进终端应用、WebView、Firefox、键盘触控映射，并加入简体中文。支持在 Windows 或 Linux 上装 APK，提供部分 ADB 调试能力。开发者公布 Linux 上368个 F-Droid 应用的测试，其中169个能完成主要功能。",
+          "why_zh": "个人开发者可尝试减少启动模拟器和占用内存的开销，用它快速检查普通 APK 界面和一些基本交互，再用官方模拟器或真机完成兼容测试。",
+          "caveat_zh": "仅个人非商业用途免费，商业使用需付费许可，并非无条件开源。支持64位 Windows 10 1803+ 或 x86-64 Linux 实机；无 GMS、无 JDWP、无 Root，每台电脑限一个实例，不能代替新版本 Android 或真机。默认发送运行统计及崩溃应用名称，可在设置关闭；Windows 程序未签名，使用官方包和 SHA256 校验，不关闭系统保护。",
+          "category": "software",
+          "url": "https://github.com/zhinea/tinydroid/releases/tag/v0.11.5",
+          "original_title": "Tinydroid 0.11.5",
+          "source_name": "Tinydroid GitHub Releases",
+          "source_language": "en",
+          "source_published_at": "2026-12-29",
+          "verification_source_urls": [
+            "https://github.com/zhinea/tinydroid",
+            "https://github.com/zhinea/tinydroid/blob/main/docs/usage.md"
+          ],
+          "id": "curated-29a760e367fd49f9ec72",
+          "checked_at": "2027-01-01T09:36:22Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Procedural Island Skills 0.3：用编码代理生成可探索的 3D 岛屿",
+          "what_zh": "这个 MIT 开源技能包通过确定性的配置和随机种子生成山脉、河流、桥梁、村庄、树木及可走进的房屋，不依赖预制模型或贴图文件。12月31日的0.3.0新增 PixiJS 3D 游戏接入包，不需额外安装 three.js，还能调整风力；原有浏览器演示可探索岛屿、切换日夜。",
+          "why_zh": "做网页小游戏、三维故事场景或交互演示时，可以用 Codex 等兼容 Agent Skills 的工具快速搭出可复用的场景原型，再加入自己的玩法。",
+          "caveat_zh": "项目与示例 MIT 免费，可先体验官方网页或自行运行；编码模型及设备成本另计。PixiJS 接入锁定 pixi.js 8.24.0 和 @pixi/3d 0.2.1。没有现成关卡、音效或敌人，旧手机上可能很卡（作者 Galaxy Note 9 实测约9帧/秒），需要针对实际设备优化。",
+          "category": "software",
+          "url": "https://github.com/proyecto26/procedural-island-skills/blob/main/CHANGELOG.md",
+          "original_title": "Changelog — 0.3.0 - 2026-12-31",
+          "source_name": "Procedural Island Skills GitHub",
+          "source_language": "en",
+          "source_published_at": "2026-12-31",
+          "verification_source_urls": [
+            "https://github.com/proyecto26/procedural-island-skills",
+            "https://github.com/proyecto26/procedural-island-skills/blob/main/skills/procedural-worlds/references/pixijs.md",
+            "https://proyecto26.com/procedural-island-skills/"
+          ],
+          "id": "curated-49b6e04f9898be2b848e",
+          "checked_at": "2027-01-01T09:36:22Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "小米公布 Robotics-2，展示工厂连续作业与家务操作",
+          "what_zh": "小米12月30日发布 Xiaomi-Robotics-2 技术介绍，称同一套视觉语言动作模型在未见环境中完成200多种任务。其六种复杂操作对比实验里，平均每项不足2小时微调数据时，成功率超过同等数据量下最优基线的两倍。厂商还报告两台机器人在工厂20小时折叠3294个料箱，并展示持续25分钟以上的洗衣收纳流程。",
+          "why_zh": "机器人开发的难点不只在单次演示，而在不同场景适应和长时间可靠工作。这些报告适合作为了解通用机器人模型、任务验证和数据投入的参考。",
+          "caveat_zh": "是小米公布的技术结果，不代表所有机器人都能复现。GitHub 目前只有说明和许可文件；模型权重、完整代码和 API 仍待开放，费用、硬件适配和具体可用时间未确认，不宜直接据此采购或部署。实际真机应用需独立安全评估。",
+          "category": "ai",
+          "url": "https://robotics.xiaomi.com/zh/xiaomi-robotics-2.html",
+          "original_title": "Xiaomi-Robotics-2：走向真实世界的通用机器人基座模型",
+          "source_name": "小米机器人研究",
+          "source_language": "zh",
+          "source_published_at": "2026-12-30",
+          "verification_source_urls": [
+            "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+            "https://robotics.xiaomi.com/zh/index.html"
+          ],
+          "id": "curated-6558d1070850cd42315b",
+          "checked_at": "2027-01-01T09:36:22Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }

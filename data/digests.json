@@ -1240,6 +1240,89 @@
           "review_status": "reviewed"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "status": "published",
+      "published_at": "2027-01-02T09:27:27Z",
+      "editor_note": "本期关注编码工具的数据保护、真机协作、多个代理管理以及可接入自选模型的视频创作。",
+      "items": [
+        {
+          "title_zh": "Codex Desktop 的 Git 差异遥测问题被公开复现",
+          "what_zh": "12月31日，一位开发者在 Codex GitHub 仓库 #71902 公布独立测试：关闭模型训练及本地遥测后，所测桌面应用版本仍向分析接口发送 Git 未提交差异，包括未忽略的新文件和模拟密钥。报告作者1月1日补充称，OpenAI 团队的12月31日回应已确认6月引入的问题，并表示已禁用该功能、部署服务端丢弃相关事件的措施。",
+          "why_zh": "AI 编程工具经常接触整个工作区，而不只是当前修改的文件。这次独立测试提醒开发者把真正的生产密钥、私有配置与普通代码隔离，不要单靠遥测开关保护秘密。",
+          "caveat_zh": "原报告用的是无效模拟密钥，不能据此认定某个真实账号泄露，也不能证明数据用于训练。已宣布的缓解措施不等于个人影响范围或历史数据删除已独立核实。若曾把真实密钥留在受影响的未提交文件中，可核对使用记录并按风险轮换；不要把真实密钥提交到仓库。",
+          "category": "software",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "original_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+          "source_name": "Codex GitHub 独立复现报告",
+          "source_language": "en",
+          "source_published_at": "2026-12-31",
+          "verification_source_urls": [
+            "https://x.com/thsottiaux/status/2138705110570336332"
+          ],
+          "id": "curated-845a16820c0914c79e58",
+          "checked_at": "2027-01-02T09:27:27Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Pinky 更新：让 Codex 等代理操作手机，保留用户审批",
+          "what_zh": "Apache 2.0 开源项目 Pinky 于1月2日发布2027.102.1。它通过 MCP 让电脑上的 Codex、Claude Code 等连接安卓或 iPhone，用户能观看、接管和审核操作记录。Android 新版可以把已完成的任务复制或转为定时任务，并修复一类微信付款链接未正确触发审批的问题。",
+          "why_zh": "需要在真实手机上检查应用界面、执行常规重复操作时，可以探索让编码代理在有人监督的环境中操作真机，而不用为每个应用单写一套脚本。",
+          "caveat_zh": "软件免费，模型费用由所选服务决定。仍是 pre-alpha，桌面端支持 macOS、Win10/11 x64 和 Linux；Android 10–17 需授权调试，iOS 16+ 的部分版本需 Mac/Xcode 设置，不支持 HarmonyOS NEXT。部分真机能力尚未验收，勿交给它执行真实付款、处理密码或敏感账户；优先用测试机，保留审批。",
+          "category": "software",
+          "url": "https://github.com/DIYgod/pinky/releases/tag/v2027.102.1",
+          "original_title": "Pinky 2027.102.1",
+          "source_name": "Pinky GitHub Releases",
+          "source_language": "en",
+          "source_published_at": "2027-01-02",
+          "verification_source_urls": [
+            "https://github.com/DIYgod/pinky",
+            "https://github.com/DIYgod/pinky/blob/main/docs/ACCEPTANCE.md"
+          ],
+          "id": "curated-92aa9b2cf35d224bf921",
+          "checked_at": "2027-01-02T09:27:27Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Antumi 2027.1：统一管理本地多种编码代理和手机任务",
+          "what_zh": "Antumi 于1月1日发布2027.1.0。它是可连接本机 Codex、Claude Code、Cursor 等工具的工作台。此次加入 MCP Registry 搜索、自定义 ACP 外部代理接入，以及在父目录下向多个 Git 子仓库委派看板任务；委派完成后可单独归档会话，并能在状态栏查看 Kimi Code 的不同周期额度。",
+          "why_zh": "手上有多个仓库、多个编码代理或需要在手机上远程查看进度时，统一界面可以帮助观察任务、审批工具操作、安排跨模块工作。",
+          "caveat_zh": "AGPL 3.0 开源，支持 Windows、macOS、Linux；手机有 Android、iOS 测试版和需签名的鸿蒙包，离家访问需另外配置连接。使用已有代理账户，不会增加官方额度；模型和远程网络服务费用另计。自定义 ACP 暂不支持定时和只读角色；先用非重要仓库核查权限、陌生 MCP 和并行修改冲突。",
+          "category": "software",
+          "url": "https://github.com/flyhero/antumi/releases/tag/v2027.1.0",
+          "original_title": "Antumi v2027.1.0",
+          "source_name": "Antumi GitHub Releases",
+          "source_language": "zh",
+          "source_published_at": "2027-01-01",
+          "verification_source_urls": [
+            "https://github.com/flyhero/antumi",
+            "https://github.com/flyhero/antumi/blob/v2027.1.0/README.md"
+          ],
+          "id": "curated-fc61e2b9dc0ccd2ade83",
+          "checked_at": "2027-01-02T09:27:27Z",
+          "review_status": "reviewed"
+        },
+        {
+          "title_zh": "Nomi 0.26：本地视频工作台增加参考片分镜与费用预估",
+          "what_zh": "Nomi 于1月1日发布0.26.0。这个开源视频工作台把分镜画布与剪辑时间线整合在一起。新版可分析参考视频并生成新的分镜方案，对照原片与新方案，选择要重拍的镜头并预估480p或720p生成费用；还支持画布编辑的整步撤销、多个参考画面和旁白替换。",
+          "why_zh": "做产品演示、短视频或原创故事分镜时，可在同一个项目中管理素材、选择镜头和剪辑，而不是分别在多个网页反复下载文件。可以先编辑随软件提供的免费样片，或接入本地 ComfyUI 工作流。",
+          "caveat_zh": "AGPL 3.0 软件免费、无需 Nomi 账户；提供 Windows 10/11 x64、Intel 与 Apple 芯片 Mac 安装包，尚无 Linux 正式安装包，安装程序未签名。实际生成及助手聊天可能由自选模型服务另外计费，云端生成需留意素材隐私；本地 ComfyUI 则需要算力。参考片须有使用权限，升级前备份项目，旧版保存可能破坏自定义分组。",
+          "category": "software",
+          "url": "https://github.com/aqm857886159/Nomi/releases/tag/v0.26.0",
+          "original_title": "Nomi v0.26.0 — 拖进一条片子，照着拍你自己的",
+          "source_name": "Nomi GitHub Releases",
+          "source_language": "zh",
+          "source_published_at": "2027-01-01",
+          "verification_source_urls": [
+            "https://github.com/aqm857886159/Nomi",
+            "https://github.com/aqm857886159/Nomi/blob/v0.26.0/README.md"
+          ],
+          "id": "curated-4abd650847e5fff24051",
+          "checked_at": "2027-01-02T09:27:27Z",
+          "review_status": "reviewed"
+        }
+      ]
     }
   ]
 }
